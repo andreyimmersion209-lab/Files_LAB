@@ -1,0 +1,8 @@
+Manufacturer: Toyota
+Cars:
+Toyota;Corolla;1.6;20000
+Toyota;Camry;2.5;30000
+Count: 2
+Average price: 25000
+Largest engine (all cars):
+Ford;Mustang GT;5;60000
