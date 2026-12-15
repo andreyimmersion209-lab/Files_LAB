@@ -1,0 +1,5 @@
+Toyota;Corolla;1.6;20000
+Ford;Mustang GT;5.0;60000
+Toyota;Camry;2.5;30000
+Volkswagen;Golf;1.4;18000
+Land Rover;Range Rover;5.0;95000
